@@ -72,6 +72,9 @@ actions:
         image_arg: -drive file={rootfs},format=raw,id=hd0,if=none
         url: ${rootfs_image_url}
         compression: zstd
+      initrd:
+        image_arg: -initrd {initrd}
+        url: ${initramfs_url}
 # BOOT_BLOCK
 - boot:
     role:

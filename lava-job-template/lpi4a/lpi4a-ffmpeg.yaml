@@ -28,6 +28,10 @@ actions:
     kernel:
       url: ${kernel_image_url}
       type: image
+    ramdisk:
+      url: ${ramdisk_url}
+      install_overlay: False
+      install_modules: False
     nfsrootfs:
       url: ${rootfs_image_url}
       compression: gz

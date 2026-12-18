@@ -47,6 +47,9 @@ actions:
         image_arg: -drive file={rootfs},format=raw,id=hd0,if=none
         url: ${rootfs_image_url}
         compression: zstd
+      initrd:
+        image_arg: -initrd {initrd}
+        url: ${initramfs_url}
       disk:
         image_arg: -device sdhci-pci -drive file={disk},format=raw,id=mmc -device sd-card,drive=mmc
         url: ${disk_image_url}
